@@ -1,7 +1,7 @@
 import type { MouseEvent } from "react";
 import { Container } from "../components/Container";
 import { InstagramIcon, WhatsappIcon } from "../components/BrandIcons";
-import { formatHours, whatsappLink } from "../lib/format";
+import { formatHours } from "../lib/format";
 import { useSite } from "../i18n/lang";
 
 const socialIcons = { instagram: InstagramIcon, whatsapp: WhatsappIcon };
@@ -13,7 +13,6 @@ export function Footer() {
   const { lang, site, t } = useSite();
   const { brand, contact, nav, openingHours, socials } = site;
   const year = new Date().getFullYear();
-  const creatorLink = whatsappLink(contact.creatorWhatsapp, contact.creatorMessage);
 
   return (
     <footer className="on-dark bg-cacau text-creme">
@@ -94,13 +93,13 @@ export function Footer() {
             )}{" "}
             {t.wantSite}{" "}
             <a
-              href={creatorLink}
+              href={contact.creatorPortfolio}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center font-semibold text-creme underline underline-offset-4 hover:no-underline md:min-h-0"
             >
               {t.talkToMe}
-              <span className="sr-only"> {t.viaWhatsApp}</span>
+              <span className="sr-only"> {t.newTab}</span>
             </a>
           </p>
         </Container>

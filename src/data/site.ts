@@ -12,6 +12,7 @@ export const contact = {
   whatsappMessage: "Olá! Vi o site da Forno & Grão e gostaria de fazer uma encomenda.",
   creatorName: "Vitor Otávio",
   creatorWhatsapp: "5531993628211", // formato 5531999999999 — WhatsApp de quem criou o site
+  creatorPortfolio: "https://portfolio.vitorotavio.workers.dev", // portfólio de quem criou o site (link do crédito no rodapé)
   creatorMessage: "Olá! Vi o site demonstrativo da Forno & Grão e quero um site assim para o meu negócio.",
 };
 
