@@ -8,7 +8,7 @@
 /* Contato — preencher antes de publicar                               */
 /* ------------------------------------------------------------------ */
 export const contact = {
-  whatsappNumber: "", // formato 5531999999999 — preencher antes de publicar
+  whatsappNumber: "5531993628211", // formato 5531999999999 — preencher antes de publicar
   whatsappMessage: "Olá! Vi o site da Forno & Grão e gostaria de fazer uma encomenda.",
   creatorName: "Vitor Otávio",
   creatorWhatsapp: "5531993628211", // formato 5531999999999 — WhatsApp de quem criou o site
